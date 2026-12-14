@@ -58,11 +58,11 @@
 
 | Главный экран | Ввод суммы | Выбор категории |
 | :---: | :---: | :---: |
-| <img src="screenshots/Главная.png" width="200"> | <img src="screenshots/Ввод.png" width="200"> | <img src="screenshots/ВыборКатегории.png" width="200"> |
+| ![Главная](screenshots/Главная.png) | ![Ввод](screenshots/Ввод.png) | ![ВыборКатегории](screenshots/ВыборКатегории.png) |
 | **Список доходов** | **Список расходов** | **Сравнение** |
-| <img src="screenshots/СписокДоходов.png" width="200"> | <img src="screenshots/СписокРасходов.png" width="200"> | <img src="screenshots/Сравнение.png" width="200"> |
+| ![СписокДоходов](screenshots/СписокДоходов.png) | ![СписокРасходов](screenshots/СписокРасходов.png) | ![Сравнение](screenshots/Сравнение.png) |
 | | **Редактирование** | **Удаление** |
-| | <img src="screenshots/Редактирование.png" width="200"> | <img src="screenshots/Удаление.png" width="200"> |
+| | ![Редактирование](screenshots/Редактирование.png) | ![Удаление](screenshots/Удаление.png) |
 
 
 </details>
